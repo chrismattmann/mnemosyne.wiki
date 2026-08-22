@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Community+Survey](https://cwiki.apache.org/confluence/display/OODT/OODT+Community+Survey)
 > Confluence page id: `55154181`; version: `1`; updated: `2015-04-09T16:12:57.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 [Prof. Dušan Sakulski](http://www.drrrc.rs/Dusan/News/News.html) of the South African SKA project made this very interesting survey. Please consider adding a response from your own experience and then simply adding another table after that:
 
  
@@ -14,7 +16,7 @@
 </colgroup>
 <tbody>
 <tr>
-<td><p><strong>Your experience implementing the Apache OODT<br />
+<td><p><strong>Your experience implementing the Mnemosyne<br />
 <br />
 </strong></p></td>
 <td></td>

@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Filemgr+User+Guide](https://cwiki.apache.org/confluence/display/OODT/OODT+Filemgr+User+Guide)
 > Confluence page id: `27827285`; version: `31`; updated: `2019-05-17T04:38:52.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ### The File Manager
 
 This self guided tutorial is intended for first time users.
@@ -305,7 +307,7 @@ Or:
 
 ### A few more tools
 
-Cameron Goodale has written some useful command line tools aliases that are worth mentioning before we continue. See the following two web pages: <https://issues.apache.org/jira/browse/OODT-306>
+Cameron Goodale has written some useful command line tools aliases that are worth mentioning before we continue. See the following two web pages: <https://github.com/chrismattmann/mnemosyne/issues>
 [BASH and TCSH shell tools for File Manager](BASH-and-TCSH-shell-tools-for-File-Manager)
 
 ### Tips and Tricks for FileManager

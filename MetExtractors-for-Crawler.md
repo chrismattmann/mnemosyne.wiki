@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/MetExtractors+for+Crawler](https://cwiki.apache.org/confluence/display/OODT/MetExtractors+for+Crawler)
 > Confluence page id: `27843317`; version: `9`; updated: `2015-05-21T14:48:06.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 In progress
 
 This is a proposal for new classes to aid in the development of MetExtractors for the Crawler (client-side met extraction).

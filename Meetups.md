@@ -2,11 +2,13 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Meetups](https://cwiki.apache.org/confluence/display/OODT/Meetups)
 > Confluence page id: `62691325`; version: `3`; updated: `2016-04-15T04:46:43.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 #
 
 # Introduction
 
-This page allow people to plan and document any meetups the Apache OODT community might want to have. If you require wiki access the please contact <dev@oodt.apache.org> with your [cwiki.apache.org](http://cwiki.apache.org) ID. We can then give you write access.
+This page allow people to plan and document any meetups the Mnemosyne community might want to have. If you require wiki access the please contact <GitHub Issues> with your [cwiki.apache.org](http://cwiki.apache.org) ID. We can then give you write access.
 
 # ApacheCon 2016
 

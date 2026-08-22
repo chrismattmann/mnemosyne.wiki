@@ -2,19 +2,21 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/CAS+Product+Server+Web+Application+-+Installation+Guide](https://cwiki.apache.org/confluence/display/OODT/CAS+Product+Server+Web+Application+-+Installation+Guide)
 > Confluence page id: `34023560`; version: `3`; updated: `2013-09-21T17:05:00.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ### Requirements
 
 The CAS Product Server web application should work on most platforms including Mac OSX, Linux (e.g. Ubuntu) and Windows. [Maven](http://maven.apache.org) is required to build the web application and a web server such as [Tomcat](http://tomcat.apache.org) is required to deploy and run the application. A running [OODT file manager](OODT-Filemgr-User-Guide) is required for the web application to work.
 
 ### Building
 
-Assuming that you have already checked out a copy of the [OODT trunk](http://svn.apache.org/repos/asf/oodt/trunk), navigate to the *webapp/fmprod* subdirectory and run the following Maven command to build the web application:
+Assuming that you have already checked out a copy of the [OODT trunk](https://github.com/chrismattmann/mnemosyne), navigate to the *webapp/fmprod* subdirectory and run the following Maven command to build the web application:
 
     mvn clean install
 
 If all goes well with the build, you should see Maven's `BUILD SUCCESS` message in the terminal window.
 
-If you encounter any issues with the build and do not see the success message, please contact either the [user](mailto:user@oodt.apache.org) or [developer](mailto:dev@oodt.apache.org) OODT mailing lists and members of the community should be able to assist you.
+If you encounter any issues with the build and do not see the success message, please contact either the [user](mailto:user@oodt.apache.org) or [developer](mailto:GitHub Issues) OODT mailing lists and members of the community should be able to assist you.
 
 ### Deployment
 

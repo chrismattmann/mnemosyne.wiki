@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Wings-OODT+Standalone](https://cwiki.apache.org/confluence/display/OODT/Wings-OODT+Standalone)
 > Confluence page id: `30757686`; version: `2`; updated: `2013-03-13T12:04:16.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 A Linux Standalone version of Wings + OODT (based on XAMPP for Linux) is available.
 You can download the Linux standalone version of Wings + OODT (file manager and workflow manager) from here:
 <http://www.wings-workflows.org/standalone/wings-portal-with-oodt.tar.gz>

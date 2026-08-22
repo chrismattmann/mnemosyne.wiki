@@ -1,7 +1,9 @@
-# What is Apache OODT Anyways?
+# What is Mnemosyne Anyways?
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=27361963](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=27361963)
 > Confluence page id: `27361963`; version: `2`; updated: `2011-06-24T11:32:46.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ## Why does this page exist?
 
 Every great open-source project has two fundamental elements, 1.) A Great Community 2.) Excellent Documentation.  Both elements are required to make the software usable and appealing to new comers.  Long time committers on the project tend to forget what it is like being new and not easily understanding OODT.  Time and time again people look at OODT and wonder, "What does OODT do...and does it provide value to ME?"  

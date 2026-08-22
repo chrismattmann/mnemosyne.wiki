@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Workflow+Manager+Help](https://cwiki.apache.org/confluence/display/OODT/Workflow+Manager+Help)
 > Confluence page id: `27843347`; version: `7`; updated: `2012-04-18T10:45:40.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # FAQ
 
 Q. **I'm triggering many Workflow events in a row and it seems to hang after a certain point. What should I do?**

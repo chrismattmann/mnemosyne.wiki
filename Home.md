@@ -1,7 +1,41 @@
-# Apache OODT
+# Mnemosyne
+
+**Mnemosyne** is data pipeline and catalog middleware: it ingests data, runs it
+through processing stages, and remembers everything about every product it
+produces — where it came from, what generated it, and what it became.
+
+It is the continuation of **Apache OODT**, created at NASA's Jet Propulsion
+Laboratory and, in 2010, the first NASA project ever contributed to the Apache
+Software Foundation. The ASF
+[retired it to the Attic in April 2023](https://attic.apache.org/projects/oodt.html)
+because the community had wound down, not because the software stopped working.
+
+Mnemosyne is named for the Titaness of memory, mother of the Muses. What this
+software actually provides is an unbroken record: every data product, its
+lineage, and the configuration that produced it. Provenance is the product.
+
+```xml
+<dependency>
+  <groupId>ai.mattmann.mnemosyne</groupId>
+  <artifactId>cas-filemgr</artifactId>
+  <version>1.11.0</version>
+</dependency>
+```
+
+Source and issues: <https://github.com/chrismattmann/mnemosyne>
+
+> **Note on naming.** *Apache OODT* is the legacy name; these pages were
+> imported from its Confluence wiki. Technical identifiers were deliberately
+> left alone, so `OODT_HOME`, `oodt-core`, the `./bin/oodt` launcher and
+> `org.apache.oodt.*` class names are unchanged in the software and are correct
+> as written throughout this wiki.
+
+---
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Apache+OODT](https://cwiki.apache.org/confluence/display/OODT/Apache+OODT)
 > Confluence page id: `13271361`; version: `96`; updated: `2019-03-26T21:53:48.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ![](https://cwiki.apache.org/confluence/download/attachments/13271361/pvee.oodt.png?version=1&modificationDate=1290520812000&api=v2)
 
 **Grid Middleware Framework for Science Data Processing, Information Integration and Retrieval**
@@ -36,9 +70,9 @@ OODT also allows for remote execution of jobs on scalable computational infrastr
 - Solutions to knowledge capture problems
 - Unification of technology, data, and metadata
 
-# Why OODT?
+# Why Mnemosyne?
 
-Traditional processing pipelines are commonly made up of custom UNIX shell scripts and fragile custom written glue code. Apache OODT uses structured XML-based capturing of the processing pipeline that can be understood and modified by non-programmers to create, edit, manage and provision workflow and task execution.
+Traditional processing pipelines are commonly made up of custom UNIX shell scripts and fragile custom written glue code. Mnemosyne uses structured XML-based capturing of the processing pipeline that can be understood and modified by non-programmers to create, edit, manage and provision workflow and task execution.
 
 OODT is used on a number of successful projects at [NASA's Jet Propulsion Laboratory/California Institute of Technology](http://jpl.nasa.gov/), and many other research institutions and universities, specifically those part of the:
 
@@ -92,14 +126,14 @@ Link - [Building OODT](Building-OODT)
 <td><p><a href="Core-User-Guides">User</a></p></td>
 <td><p><a href="Core-Developer-Guides">Dev</a></p></td>
 <td><p><a href="Core-Tutorials">Tutorials</a></p></td>
-<td><p><a href="https://issues.apache.org/jira/browse/OODT">Jira</a></p></td>
+<td><p><a href="https://github.com/chrismattmann/mnemosyne/issues">Jira</a></p></td>
 </tr>
 <tr>
 <td><p><a href="Catalog-and-Archive">Catalog and Archive</a></p></td>
 <td><p><a href="CAS-User-Guides">User</a></p></td>
 <td><p><a href="CAS-Developer-Guides">Dev</a></p></td>
 <td><p><a href="CAS-Tutorials">Tutorials</a></p></td>
-<td><p><a href="https://issues.apache.org/jira/browse/OODT">Jira</a></p></td>
+<td><p><a href="https://github.com/chrismattmann/mnemosyne/issues">Jira</a></p></td>
 </tr>
 <tr>
 <td><p><a href="OODT-Grid">Grid</a></p></td>
@@ -107,11 +141,15 @@ Link - [Building OODT](Building-OODT)
 <td><p><a href="Grid-Developer-Guides">Dev</a></p></td>
 <td><p><br />
 </p></td>
-<td><p><a href="https://issues.apache.org/jira/browse/OODT">Jira</a></p></td>
+<td><p><a href="https://github.com/chrismattmann/mnemosyne/issues">Jira</a></p></td>
 </tr>
 </tbody>
 </table>
 
-# Contributing to OODT
+# Contributing
 
-- [Getting started with Apache OODT](Getting-started-with-Apache-OODT)
+- [Getting started with Mnemosyne](Getting-started-with-Apache-OODT)
+- Issues and pull requests: <https://github.com/chrismattmann/mnemosyne>
+
+The Apache JIRA, the `dev@oodt.apache.org` mailing list and the Confluence
+wiki were retired with the Apache project and are no longer monitored.

@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Maven+Archetypes+for+OODT](https://cwiki.apache.org/confluence/display/OODT/Maven+Archetypes+for+OODT)
 > Confluence page id: `26117067`; version: `2`; updated: `2011-03-31T23:56:52.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Overview
 
 Maven offers an improved way to export, configure and build OODT called Archetypes.  This wiki will be used to capture thoughts, ideas and plans for the first archetypes we develop for OODT.  To keep things simple we are going to initially focus on a small number of modules that are typically deployed and configured together.

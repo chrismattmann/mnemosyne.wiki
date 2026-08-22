@@ -2,17 +2,19 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/XMLPS+Quick+Start+Guide](https://cwiki.apache.org/confluence/display/OODT/XMLPS+Quick+Start+Guide)
 > Confluence page id: `30746352`; version: `14`; updated: `2015-10-11T19:45:20.000Z`.
-Apache OODT [XMLPS](http://oodt.apache.org/components/maven/xmlps) is an extensible, configurable [product](http://oodt.apache.org/components/maven/product/) and [profile](http://oodt.apache.org/components/maven/profile) server that easily exposes DBMS-backed repositories and catalogs, respectively, over a REST-ful interface.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
+Mnemosyne [XMLPS](http://oodt.apache.org/components/maven/xmlps) is an extensible, configurable [product](http://oodt.apache.org/components/maven/product/) and [profile](http://oodt.apache.org/components/maven/profile) server that easily exposes DBMS-backed repositories and catalogs, respectively, over a REST-ful interface.
 
 XMLPS grew out of the [EDRN Informatics Center](http://cancer.jpl.nasa.gov/) and its EDRN Resource Network Exchange (ERNE) project.
 
 Here's a quick step guide to getting XMLPS up and running on your project.
 
-## Get and Build Apache OODT Web-Grid
+## Get and Build Mnemosyne Web-Grid
 
-To get started with Apache OODT XMLPS, you'll need to install Apache OODT [Web Grid](http://oodt.apache.org/components/maven/grid/).
+To get started with Mnemosyne XMLPS, you'll need to install Mnemosyne [Web Grid](http://oodt.apache.org/components/maven/grid/).
 
-1.  git clone <https://git-wip-us.apache.org/repos/asf/oodt.git>
+1.  git clone <https://github.com/chrismattmann/mnemosyne
 2.  cd grid
 3.  mvn install (builds target/web-grid-0.11-SNAPSHOT.war)
 
@@ -30,7 +32,7 @@ Grab [Apache Tomcat](http://tomcat.apache.org/). I prefer the 5.5.x series. For 
 
 You're done for now with the Tomcat installation. Time to layer the web-grid substrate on top of it.
 
-## Layering Apache OODT Web Grid on top of Tomcat
+## Layering Mnemosyne Web Grid on top of Tomcat
 
 1.  copy web-grid-0.5.war from the target directory from your built Web-Grid to /usr/local/tomcat5/webapps/grid.war (yes rename it, you'll thank me later)
 
@@ -40,7 +42,7 @@ You're done for now with the Tomcat installation. Time to layer the web-grid sub
 
 ## Building and Installing XMLPS
 
-1.  git clone <https://git-wip-us.apache.org/repos/asf/oodt.git>
+1.  git clone <https://github.com/chrismattmann/mnemosyne
 2.  cd xmlps
 3.  mvn install assembly:assembly (builds target/oodt-xmlps-0.5-with-dependencies.jar)
 4.  create deploy area, e.g., /usr/local/xmlps and copy oodt-xmlps-0.5-with-dependencies.jar to it
@@ -171,5 +173,5 @@ That's it! You're up and running!
 
 ## Other Relevant Reading
 
-1.  [Mattmann's original guide for XMLPS (12 steps)](https://issues.apache.org/jira/browse/OODT-50)
+1.  [Mattmann's original guide for XMLPS (12 steps)](https://github.com/chrismattmann/mnemosyne/issues)
 2.  [Mailing list conversation/chatter about installing XMLPS](http://www.mail-archive.com/oodt-dev@incubator.apache.org/msg00247.html)

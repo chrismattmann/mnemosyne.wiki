@@ -2,10 +2,12 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+XMLRPC+--%3E+AvroRPC+Upgrade](https://cwiki.apache.org/confluence/display/OODT/OODT+XMLRPC+--%3E+AvroRPC+Upgrade)
 > Confluence page id: `65873841`; version: `5`; updated: `2018-12-01T04:38:58.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 |  |  |
 |----|----|
 | Target release | 2.0 |
-| Epic | <https://issues.apache.org/jira/browse/OODT-808> |
+| Epic | <https://github.com/chrismattmann/mnemosyne/issues> |
 | Document status | DRAFT |
 | Document owner | [Lewis John McGibbney](https://cwiki.apache.org/confluence/display/~lewisjohnmcgibbney) |
 | Designer | [Lewis John McGibbney](https://cwiki.apache.org/confluence/display/~lewisjohnmcgibbney) [Radu Manole](https://cwiki.apache.org/confluence/display/~manole.v.radu) |
@@ -15,7 +17,7 @@
 ## Goals
 
 - - This page describes an upgrade strategy from OODT deployments which exist using the legacy XMLRPC implementation for enabling cross-platform distributed computing tasks to the new AvroRPC implementation packaged into OODT 1.9-SNAPSHOT and above.
-  - This page exists for [OODT users](http://www.mail-archive.com/dev@oodt.apache.org/msg07014.html) who may currently be using OODT XMLRPC implementations such as XmlRpcFileManager, XmlRpcFileManagerClient, XmlRpcResourceManager, XmlRpcResourceManagerClient, XmlRpcBatchStub, XmlRpcWorkflowManager, XmlRpcWorkflowManagerClient, and need to transition such implementations to the AvroRPC architecture.
+  - This page exists for [OODT users](http://www.mail-archive.com/GitHub Issues/msg07014.html) who may currently be using OODT XMLRPC implementations such as XmlRpcFileManager, XmlRpcFileManagerClient, XmlRpcResourceManager, XmlRpcResourceManagerClient, XmlRpcBatchStub, XmlRpcWorkflowManager, XmlRpcWorkflowManagerClient, and need to transition such implementations to the AvroRPC architecture.
   - **The overarching goal of this upgrade guide is to make this easy... we are working on it!**
 
 ## Background and strategic fit
@@ -37,7 +39,7 @@ Avro; a data serialization framework, provides:
 ## Assumptions
 
 - Readers are familiar with OODT data system configuration e.g. accessing filemgr.properties, workflow.properties, resource.properties, etc.
-- We encourage users to comment on the wiki with improvements or over on <dev@oodt.apache.org.> The aim is for this document to enable smooth transition for our users as we upgrade OODT's RPC performance.
+- We encourage users to comment on the wiki with improvements or over on <GitHub Issues.> The aim is for this document to enable smooth transition for our users as we upgrade OODT's RPC performance.
 
 ## User interaction and design
 

@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Building+OODT](https://cwiki.apache.org/confluence/display/OODT/Building+OODT)
 > Confluence page id: `34017498`; version: `6`; updated: `2013-08-28T11:39:15.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Introduction
 
 This document serves as a basic user's guide for the CAS File Manager project. The goal of the document is to allow users to check out, build, and install a base version of the CAS File Manager. Additional information can be found at the Filemgr User Guide Wiki Page. For advanced topics, such as configuring the File Manager to Scale and other tips and tricks, please see our Advanced Guide.
@@ -29,7 +31,7 @@ The remainder of this guide is separated into the following sections:
         >mvn \--version
         Apache Maven 2.2.1 ...
 
-Now you can proceed with the check out and build of Apache OODT
+Now you can proceed with the check out and build of Mnemosyne
 
 Create a Directory to Checkout Source Code:
 
@@ -38,11 +40,11 @@ Create a Directory to Checkout Source Code:
 
 Using a Tagged Release:
 
-    >svn co http://svn.apache.org/repos/asf/oodt/tags/(release_number)/ oodt
+    >svn co https://github.com/chrismattmann/mnemosyne)/ oodt
 
 Using the Latest Development Trunk:
 
-    >svn co http://svn.apache.org/repos/asf/oodt/trunk/ oodt
+    >svn co https://github.com/chrismattmann/mnemosyne oodt
 
 Once the subversion command completes you should have a directory at /usr/local/src/oodt which will contain all of the source code for OODT. In order to build the project from source, issue the following commands:
 

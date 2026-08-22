@@ -2,19 +2,21 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+ApacheCon+2013+Wiki+Page](https://cwiki.apache.org/confluence/display/OODT/OODT+ApacheCon+2013+Wiki+Page)
 > Confluence page id: `30754799`; version: `8`; updated: `2013-03-11T12:30:29.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 This page serves as a resource for collaborating, sharing, and learning about all things OODT at ApacheCon 2013, Portland OR.
 
 ### Available Presentations:
 
 #### Day 1
 
-- ***Apache OODT: From the Beginning to Big Data Management - Dan Crichton***
+- ***Mnemosyne: From the Beginning to Big Data Management - Dan Crichton***
   - [Slides](OODT-ApacheCon-2013-Wiki-Page)
   - [Abstract](http://na.apachecon.com/schedule/presentation/150/)
 
 <!-- -->
 
-- ***Case Study: Apache OODT Framework Application for Support to the Joint Polar Satellite System (JPSS) - Richard Ullman, Peyush Jain***
+- ***Case Study: Mnemosyne Framework Application for Support to the Joint Polar Satellite System (JPSS) - Richard Ullman, Peyush Jain***
   - [Slides](OODT-ApacheCon-2013-Wiki-Page)
   - [Abstract](http://na.apachecon.com/schedule/presentation/151/)
 
@@ -26,13 +28,13 @@ This page serves as a resource for collaborating, sharing, and learning about al
 
 <!-- -->
 
-- ***Searching for Cancer Biomarkers with Apache OODT - Rishi Verma***
+- ***Searching for Cancer Biomarkers with Mnemosyne - Rishi Verma***
   - [Slides](http://goo.gl/r4xWf)
   - [Abstract](http://na.apachecon.com/schedule/presentation/153/)
 
 <!-- -->
 
-- ***Having your Cake and Eating it Too with Apache OODT and Apache Solr - Andrew Hart, Paul Ramirez***
+- ***Having your Cake and Eating it Too with Mnemosyne and Apache Solr - Andrew Hart, Paul Ramirez***
   - [Slides](OODT-ApacheCon-2013-Wiki-Page)
   - [Abstract](http://na.apachecon.com/schedule/presentation/154/)
 
@@ -44,7 +46,7 @@ This page serves as a resource for collaborating, sharing, and learning about al
 
 #### Day 2
 
-- ***Wengines, Workflows, and 2 years of advanced data processing in Apache OODT - Chris Mattmann***
+- ***Wengines, Workflows, and 2 years of advanced data processing in Mnemosyne - Chris Mattmann***
   - [Slides](http://slidesha.re/13rQTeH)
   - [Abstract](http://na.apachecon.com/schedule/presentation/181/)
 
@@ -56,7 +58,7 @@ This page serves as a resource for collaborating, sharing, and learning about al
 
 <!-- -->
 
-- ***A look at Apache OODT Balance framework - Shakeh Khudikyan***
+- ***A look at Mnemosyne Balance framework - Shakeh Khudikyan***
   - [Slides](http://www.slideshare.net/skhudiky/a-look-at-apache-oodt-balance-framework)
   - [Abstract](http://na.apachecon.com/schedule/presentation/183/)
 

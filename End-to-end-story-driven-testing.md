@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/End-to-end+story-driven+testing](https://cwiki.apache.org/confluence/display/OODT/End-to-end+story-driven+testing)
 > Confluence page id: `44303958`; version: `2`; updated: `2014-08-08T16:11:19.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Story
 
 As a developer I find it far more efficient writing stories and utilizing Behaviour Driven Development & [Living documentation](http://wakaleo.com/thucydides-sample-reports/) to make sure the code is tested rather than individual JUnit tests. Utilising frameworks like [JBehave](http://jbehave.org/reference/stable/getting-started.html), Cucumber etc allow developers to write Stories (like this one), add them to the test suite and write tests against the individual sections, this also aids reusability.

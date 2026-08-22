@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Crawler+Help](https://cwiki.apache.org/confluence/display/OODT/OODT+Crawler+Help)
 > Confluence page id: `26804785`; version: `8`; updated: `2013-09-04T18:00:38.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 If like me, it's the first time you're trying to get a working crawler, here are a few simple guidelines that will hopefully be of use to you (this page is by no means a complete tutorial or official user guide).
 
 Please note, this page was updated in response to [this email](http://mail-archives.apache.org/mod_mbox/oodt-dev/201106.mbox/%3CE7399835-05B3-4B5B-AC91-19B2289D60E4@jpl.nasa.gov%3E).
@@ -66,7 +68,7 @@ Notes:
 
 1.  I had a file manager listening on <http://localhost:9000>.
 2.  I've used an external meta data extractor (written in python) to extract data from HDF5 files.
-3.  MetExtractorProductCrawler example configuration can be found in the source (allows you to specify how the crawler will run your extractor): <https://svn.apache.org/repos/asf/oodt/trunk/metadata/src/main/resources/examples/extern-config.xml>
+3.  MetExtractorProductCrawler example configuration can be found in the source (allows you to specify how the crawler will run your extractor): <https://github.com/chrismattmann/mnemosyne
 
 ###### MetExtractorProductCrawler, using the TikaCmdLineMetExtractor (an easier approach)
 
@@ -144,5 +146,5 @@ Notes:
 2.  I've used an external meta data extractor (written in python) to extract data from HDF5 files.
 3.  AutoDetectProductCrawler example configuration can be found in the source:
     - Uses the same metadata extractor specification file (you will have one of these for each mime-type).
-    - Allows you to define your [mime-types](https://svn.apache.org/repos/asf/oodt/trunk/crawler/src/main/resources/examples/mimetypes.xml) – that is, give a mime-type for a given filename regular expression.
-    - [maps your mime-types](https://svn.apache.org/repos/asf/oodt/trunk/crawler/src/main/resources/examples/mime-extractor-map.xml) to extractors.
+    - Allows you to define your [mime-types](https://github.com/chrismattmann/mnemosyne) – that is, give a mime-type for a given filename regular expression.
+    - [maps your mime-types](https://github.com/chrismattmann/mnemosyne) to extractors.

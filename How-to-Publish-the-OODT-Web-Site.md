@@ -2,13 +2,15 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/How+to+Publish+the+OODT+Web+Site](https://cwiki.apache.org/confluence/display/OODT/How+to+Publish+the+OODT+Web+Site)
 > Confluence page id: `23333676`; version: `21`; updated: `2017-07-28T02:43:07.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Making Changes
 
 The OODT website is driven using the [Jekyll blogging framework](https://jekyllrb.com/). You can find Jekyll installation instructions [here](https://jekyllrb.com/docs/installation/).
 
  
 
-To start the Jekyll hosted website checkout the OODT source code from <https://git-wip-us.apache.org/repos/asf/oodt.git> and then switch to the site-dev branch. This is the branch that contains all of the website source files and some configuration options that Jenkins understands. In this directory run: 
+To start the Jekyll hosted website checkout the OODT source code from <https://github.com/chrismattmann/mnemosyne and then switch to the site-dev branch. This is the branch that contains all of the website source files and some configuration options that Jenkins understands. In this directory run: 
 
     jekyll serve
 
@@ -37,7 +39,7 @@ You will need to:
 
 2.  mvn site:stage
 
-3.  Copy the contents of target/staging/ to the asf-site branch in Apache OODT github
+3.  Copy the contents of target/staging/ to the asf-site branch in Mnemosyne github
 
 # Publishing the changes
 

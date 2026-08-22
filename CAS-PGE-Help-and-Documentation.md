@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/CAS-PGE+Help+and+Documentation](https://cwiki.apache.org/confluence/display/OODT/CAS-PGE+Help+and+Documentation)
 > Confluence page id: `26117368`; version: `16`; updated: `2014-04-23T15:54:06.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ## Introduction
 
 Here we will try to explain what CAS-PGE is and when a user should consider using it.  

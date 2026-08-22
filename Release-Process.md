@@ -2,11 +2,26 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Release+Process](https://cwiki.apache.org/confluence/display/OODT/Release+Process)
 > Confluence page id: `24183269`; version: `63`; updated: `2021-10-08T15:24:46.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
+> ## ⚠️ Legacy — Apache release process
+>
+> This page documents the **Apache Software Foundation** release process: PMC
+> votes, `dist.apache.org`, signing with an `@apache.org` identity, and
+> announcements to `announce@apache.org`. None of it applies to Mnemosyne,
+> which is not an ASF project.
+>
+> It is kept for historical reference and because parts of the Maven mechanics
+> are still instructive. Mnemosyne releases publish to Maven Central under
+> `ai.mattmann.mnemosyne`; that process is documented on
+> [GitHub](https://github.com/chrismattmann/mnemosyne).
+
+
 #
 
 # How to release
 
-This page documents the Apache OODT release process. Hold on to your butts.
+This page documents the Mnemosyne release process. Hold on to your butts.
 
 # Steps
 
@@ -16,15 +31,15 @@ This page documents the Apache OODT release process. Hold on to your butts.
 
 3.  Make sure you have your PGP key entered into <https://id.apache.org/>
     1.  Your KEYS will then be present in: <https://people.apache.org/keys/group/oodt.asc> 
-    2.  Double check that your key is present in KEYS file at <http://github.com/apache/oodt/tree/master/KEYS> 
+    2.  Double check that your key is present in KEYS file at <https://github.com/chrismattmann/mnemosyne/tree/master/KEYS> 
 
 4.  Update CHANGES.txt to reflect release date
 
-5.  Update the [RADIX script](https://github.com/apache/oodt/blob/master/mvn/archetypes/radix/src/main/resources/bin/radix) to pull the new version of OODT you are about to release. e.g., for 0.9:
+5.  Update the [RADIX script](https://github.com/chrismattmann/mnemosyne/blob/master/mvn/archetypes/radix/src/main/resources/bin/radix) to pull the new version of OODT you are about to release. e.g., for 0.9:
 
     **Update RADIX**
 
-        mvn archetype:generate -DarchetypeGroupId=org.apache.oodt \
+        mvn archetype:generate -DarchetypeGroupId=ai.mattmann.mnemosyne \
             -DarchetypeArtifactId=radix-archetype -DarchetypeVersion=1.0 \ // update -DarchetypeVersion value
             -Doodt=0.9 -DgroupId=com.mycompany \                  // update -Doodt value
             -DartifactId=oodt -Dversion=0.1
@@ -85,11 +100,11 @@ This page documents the Apache OODT release process. Hold on to your butts.
 
 26. svn commit
 
-27. Send an email like the following (with subject line: [VOTE](#) Apache OODT \<version\> release) to dev@oodt.apache.org:
+27. Send an email like the following (with subject line: [VOTE](#) Mnemosyne \<version\> release) to GitHub Issues:
 
         Hi Folks,
 
-        I have posted a [Nth] release candidate for the Apache OODT <version> release. The
+        I have posted a [Nth] release candidate for the Mnemosyne <version> release. The
         source code is at:
 
         https://dist.apache.org/repos/dist/dev/oodt/
@@ -102,20 +117,20 @@ This page documents the Apache OODT release process. Hold on to your butts.
 
         The release was made from the OODT <version> tag (r<number>) at:
 
-        http://svn.apache.org/repos/asf/oodt/tags/<version>/
+        https://github.com/chrismattmann/mnemosyne
 
         A staged Maven repository is available at:
 
         <paste link to repository.apache.org link here>
 
-        Please vote on releasing these packages as Apache OODT <version>. The vote is
+        Please vote on releasing these packages as Mnemosyne <version>. The vote is
         open for at least the next 72 hours.
 
         Only votes from OODT PMC are binding, but folks are welcome to check the
         release candidate and voice their approval or disapproval. The vote passes
         if at least three binding +1 votes are cast.
 
-        [ ] +1 Release the packages as Apache OODT <version>
+        [ ] +1 Release the packages as Mnemosyne <version>
 
         [ ] -1 Do not release the packages because...
 

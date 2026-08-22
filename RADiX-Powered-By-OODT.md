@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/RADiX+Powered+By+OODT](https://cwiki.apache.org/confluence/display/OODT/RADiX+Powered+By+OODT)
 > Confluence page id: `26117070`; version: `96`; updated: `2018-09-16T21:03:43.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 Formerly named OODT Easy Install
 
 The effort was renamed to RADiX to help delineate it from the core distribution of OODT. RADiX will be both easy and awesome. By default it is already RAD.
@@ -57,7 +59,7 @@ You should then edit the radix file replacing the parameters below with whatever
 
   - The *version* indicates the initial version label for your project. 
 
-  - The *oodt* flag indicates the version of OODT that you want your project to be built on. **N.B.**, this should most likely match the [most recent version of OODT](https://search.maven.org/search?q=g:org.apache.oodt).
+  - The *oodt* flag indicates the version of OODT that you want your project to be built on. **N.B.**, this should most likely match the [most recent version of OODT](https://central.sonatype.com/search?q=g:ai.mattmann.mnemosyne).
 
 <!-- -->
 
@@ -322,7 +324,7 @@ Expand source
 | /crawler | Project specific crawler configuration, policy, and scripts |
 | /filemgr | Project specific filemgr configuration, policy, and scripts |
 | /workflow | Project specific workflow configuration, policy, and scripts |
-| /webapps | Web Applications from Apache OODT |
+| /webapps | Web Applications from Mnemosyne |
 | /extensions | Extensions to the OODT framework to do metadata extraction, archive layout (aka versioner), workflow tasks, crawler actions |
 | /distribution | Distribution package project for system level build, configuration, and scripts |
 

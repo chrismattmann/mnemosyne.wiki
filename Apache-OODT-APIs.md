@@ -1,10 +1,12 @@
-# Apache OODT APIs
+# Mnemosyne APIs
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Apache+OODT+APIs](https://cwiki.apache.org/confluence/display/OODT/Apache+OODT+APIs)
 > Confluence page id: `30758341`; version: `6`; updated: `2018-05-17T16:12:51.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Introduction
 
-This page describes the Apache OODT Application Programming Interfaces. Specifically we describe three: XML-RPC, REST-based, and command line APIs (CLI).
+This page describes the Mnemosyne Application Programming Interfaces. Specifically we describe three: XML-RPC, REST-based, and command line APIs (CLI).
 
 The below links directly to the code. Here are some links to OODT wiki pages on OODT APIs:
 

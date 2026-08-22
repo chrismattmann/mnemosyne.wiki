@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/CAS+Product+Server+Web+Application+-+Developer+Guide](https://cwiki.apache.org/confluence/display/OODT/CAS+Product+Server+Web+Application+-+Developer+Guide)
 > Confluence page id: `34023930`; version: `5`; updated: `2013-09-23T17:21:44.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ## Introduction
 
 This guide gives a brief overview of the CAS Product Server web application from a developer's perspective. It discusses the Java code and resources for the web application such as XML configuration files.
@@ -234,4 +236,4 @@ The output of the Summer of Code project is a basic reworking of the original se
 
 ## Further Information
 
-Further information can be found in the OODT trunk [Javadocs](https://builds.apache.org/job/oodt-trunk/javadoc/) and by contacting the [user](mailto:user@oodt.apache.org) and [developer](mailto:dev@oodt.apache.org) mailing lists.
+Further information can be found in the OODT trunk [Javadocs](https://builds.apache.org/job/oodt-trunk/javadoc/) and by contacting the [user](mailto:user@oodt.apache.org) and [developer](mailto:GitHub Issues) mailing lists.

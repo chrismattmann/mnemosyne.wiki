@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Workflow2+Quick+Start+Guide](https://cwiki.apache.org/confluence/display/OODT/Workflow2+Quick+Start+Guide)
 > Confluence page id: `30745630`; version: `5`; updated: `2012-12-18T14:05:40.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ## Introduction
 
 This page is intended to provide a guide to quickly start using the Workflow2
@@ -52,7 +54,7 @@ A. Yes. Workflow1 policy is fully backwards compatible.
 
 Q. **Are their some sample set of policy files in the Workflow package?**
 
-A. Yes. For Workflow1 Policy, click [here](http://svn.apache.org/repos/asf/oodt/trunk/workflow/src/main/resources/examples/). For Workflow2 Policy, click [here](http://svn.apache.org/repos/asf/oodt/trunk/workflow/src/main/resources/examples/wengine/).
+A. Yes. For Workflow1 Policy, click [here](https://github.com/chrismattmann/mnemosyne). For Workflow2 Policy, click [here](https://github.com/chrismattmann/mnemosyne).
 
 Q. **Can I use Workflow1 policy to define parallel tasks in my Workflow?**
 

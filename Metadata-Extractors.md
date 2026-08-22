@@ -2,13 +2,15 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Metadata+Extractors](https://cwiki.apache.org/confluence/display/OODT/Metadata+Extractors)
 > Confluence page id: `47384065`; version: `9`; updated: `2018-09-28T20:59:54.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Introduction
 
 The role of a metadata extractor is extract metadata from one or more product *types*. In order to extract metadata, the extractor must understand the product type format, parse the product, and return metadata to be associated with the product. CAS-Curator, for example, uses metadata extractors to generate metadata for products in its staging area, both as a preview to the curator, and also during the course of data ingestion.
 
 # Java API
 
-The CAS-Metadata project contains an interface class, [org.apache.oodt.cas.metadata.MetExtractor](https://github.com/apache/oodt/blob/master/metadata/src/main/java/org/apache/oodt/cas/metadata/MetExtractor.java). This API consists of two primary methods (with multiple method signatures each). This API can be seen below:
+The CAS-Metadata project contains an interface class, [org.apache.oodt.cas.metadata.MetExtractor](https://github.com/chrismattmann/mnemosyne/blob/master/metadata/src/main/java/org/apache/oodt/cas/metadata/MetExtractor.java). This API consists of two primary methods (with multiple method signatures each). This API can be seen below:
 
 **org.apache.oodt.cas.metadata.MetExtractor.java**Expand source
 
@@ -162,7 +164,7 @@ In order to implement a new extractor, a developer may implement the MetExtract
 
 The CAS-Metadata project contains a number of existing metadata extractor implementations that the developer can directly leverage. These extractors can be found at the following package
 
-<https://github.com/apache/oodt/tree/master/metadata/src/main/java/org/apache/oodt/cas/metadata/extractors>
+<https://github.com/chrismattmann/mnemosyne/tree/master/metadata/src/main/java/org/apache/oodt/cas/metadata/extractors>
 
 A few have ben documented below, however additional implementations also exist at the link above so check them out.
 

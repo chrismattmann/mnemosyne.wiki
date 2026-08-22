@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Replace+OODT%27s+XMLPRC+with+Avro%27s+RPC](https://cwiki.apache.org/confluence/display/OODT/Replace+OODT%27s+XMLPRC+with+Avro%27s+RPC)
 > Confluence page id: `57902611`; version: `22`; updated: `2015-08-22T11:35:05.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ###
 
 # Introduction
@@ -84,9 +86,9 @@ Establish a path for switching to avrorpc (with the mentor) - try to abstract th
 Started studying the XMLRPC uses inside the project and created [XMLRPC uses](XMLRPC-uses) to document it. Continued work on Replace XMLRPC with Avro inside the crawler module.
 Created the following JIRA tasks to track progress:
 
-[OODT-851](https://issues.apache.org/jira/browse/OODT-851) - Getting issue details... STATUS
+[OODT-851](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
 
-[OODT-852](https://issues.apache.org/jira/browse/OODT-852) - Getting issue details... STATUS
+[OODT-852](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
 
 ### Objectives
 
@@ -109,8 +111,8 @@ I studied the XMLRPC uses in the project and posted the details in [XMLRPC uses
 
 ### Objectives
 
-- Replace XMLRPC with Avro inside the crawler module (continued).  [OODT-852](https://issues.apache.org/jira/browse/OODT-852) - Getting issue details... STATUS
-- Come up with a way to abstract the use of XMLRPC in the existing modules based on the results in [XMLRPC uses](XMLRPC-uses).  [OODT-851](https://issues.apache.org/jira/browse/OODT-851) - Getting issue details... STATUS
+- Replace XMLRPC with Avro inside the crawler module (continued).  [OODT-852](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
+- Come up with a way to abstract the use of XMLRPC in the existing modules based on the results in [XMLRPC uses](XMLRPC-uses).  [OODT-851](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
 
 ### Future Actions
 
@@ -124,14 +126,14 @@ Replace XMLRPC with Avro inside the crawler module. After that create a proposal
 
 ### Review of Previous Actions
 
-- Replace XMLRPC with Avro inside the crawler module (done).  [OODT-852](https://issues.apache.org/jira/browse/OODT-852) - Getting issue details... STATUS
-- Come up with a way to abstract the use of XMLRPC in the existing modules based on the results in [XMLRPC uses](XMLRPC-uses).  [OODT-851](https://issues.apache.org/jira/browse/OODT-851) - Getting issue details... STATUS
+- Replace XMLRPC with Avro inside the crawler module (done).  [OODT-852](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
+- Come up with a way to abstract the use of XMLRPC in the existing modules based on the results in [XMLRPC uses](XMLRPC-uses).  [OODT-851](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
   <https://github.com/Cyan3/oodt/commit/a54f05c9111ee8d2bc95e1831a1bcc8fe7073268>
 
 ### Objectives
 
-- Implement AvroRPC with String parameters in the catalog module:  [OODT-855](https://issues.apache.org/jira/browse/OODT-855) - Getting issue details... STATUS
-- separate xmlrpc logic in filemrg module.  [OODT-856](https://issues.apache.org/jira/browse/OODT-856) - Getting issue details... STATUS
+- Implement AvroRPC with String parameters in the catalog module:  [OODT-855](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
+- separate xmlrpc logic in filemrg module.  [OODT-856](https://github.com/chrismattmann/mnemosyne/issues) - Getting issue details... STATUS
 
 ### Future Actions
 

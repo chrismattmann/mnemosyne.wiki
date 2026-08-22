@@ -1,7 +1,9 @@
-# Getting started with Apache OODT
+# Getting started with Mnemosyne
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Getting+started+with+Apache+OODT](https://cwiki.apache.org/confluence/display/OODT/Getting+started+with+Apache+OODT)
 > Confluence page id: `14811150`; version: `9`; updated: `2015-10-11T19:46:47.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 ##
 
 ## Overview
@@ -30,17 +32,17 @@ Most communication is done through email and the mailing lists. Because of this 
 
 Users can get by with subscribing to only the user@ mailing list. Developers should subscribe to dev@ list. In order to post to any list, for example to ask a questions, it is necessary to first be subscribed to that list. Below are links for subscribing to the different mailing lists.
 
-user-subscribe@oodt.apache.org
+GitHub Issues
 
-dev-subscribe@oodt.apache.org
+GitHub Issues
 
-commits-subscribe@oodt.apache.org
+GitHub Issues
 
 private-subscribe@oodt.apache.org
 
 #### JIRA and Issue/Request Tracking
 
-If mailing lists provide the ongoing conversation for the community, the issue/request tracking system provides a repository for the current state of the project. The request tracking system is JIRA system and it can be accessed at this address: <https://issues.apache.org/jira/browse/OODT>.
+If mailing lists provide the ongoing conversation for the community, the issue/request tracking system provides a repository for the current state of the project. The request tracking system is JIRA system and it can be accessed at this address: <https://github.com/chrismattmann/mnemosyne/issues>.
 
 The JIRA system is the central repository for all work wanting to be included int the OODT source code base. The system tracks issues and feature requests by component, by version, and by status. You can view what requests are assigned to what person, what requests are currently being worked on, and which ones haven't been scheduled. You can search all requests by keyword or by various categories and filters. We will go into detail later on how to use the JIRA system to propose new functionality and submit bug fixes. For now understand this: If you are going to be a developer you will need to understand how to use the JIRA system as this is where you will propose new functionality, submit bug fixes, give you input on features other developers may be working on, and coordinate actions with other developers on specific pieces of functionality.
 

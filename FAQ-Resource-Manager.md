@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/FAQ+-+Resource+Manager](https://cwiki.apache.org/confluence/display/OODT/FAQ+-+Resource+Manager)
 > Confluence page id: `27845572`; version: `3`; updated: `2012-05-02T11:00:14.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 This page is a collection of gotcha's and surprises I have come across while using the Resource Manager. If you encounter any of your own, please add them here including the errors from the logs, to people will be able to find this page via Google.
 
 ### Q: Whenever I submit more jobs than the number of available nodes in nodes.xml I get the following error message: **Failed to find available node for job spec : null**

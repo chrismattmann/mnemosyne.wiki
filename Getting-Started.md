@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Getting+Started](https://cwiki.apache.org/confluence/display/OODT/Getting+Started)
 > Confluence page id: `109445330`; version: `2`; updated: `2019-03-26T21:51:39.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 OODT is a middleware, hence it is not an out-of-the-box solution. However, we created the RADiX build system to make it easy to get started with OODT. RADiX manages all the hard work behind-the-scenes, and compiles a fully-operational OODT platform that is ready for development and deployment. We use RADiX to provide pre-configured build environments using Vagrant and Docker.
 
 ## Option 1 - Using Vagrant

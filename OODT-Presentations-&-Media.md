@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=33295012](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=33295012)
 > Confluence page id: `33295012`; version: `4`; updated: `2016-01-13T20:32:47.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 - [ApacheCon NA 2013: Apache in Science track](http://acna13.crowdvine.com/talk/by_track/1969) ([slides](OODT-ApacheCon-2013-Wiki-Page))
 - [ApacheCon NA 2011: Apache in Space! (OODT) track](http://na11.apachecon.com/talk/by_track/1396) ([slides](http://archive.apachecon.com/na2011/presentations/09-Wednesday/A-Apache_In_Space/) \| [audio](http://www.feathercast.org/podcasts/ApacheConNA2011/Wednesday/))
 - [OODT has graduated and is now a Top Level Project!](http://www.mail-archive.com/oodt-dev@incubator.apache.org/msg00337.html)

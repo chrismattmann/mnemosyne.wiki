@@ -1,14 +1,20 @@
-# Apache OODT Wiki
+# Mnemosyne Wiki
 
-Imported from the archived Apache Confluence OODT space.
+[Mnemosyne](Home) is the continuation of **Apache OODT**, retired to the
+[Apache Attic](https://attic.apache.org/projects/oodt.html) in April 2023.
+*Apache OODT* is the legacy name.
+
+[Source &amp; issues on GitHub](https://github.com/chrismattmann/mnemosyne)
+
+Pages imported from the archived Apache OODT Confluence space.
 
 ## Pages
 
 - [.bookmarks](bookmarks)
 - [A Guide to Streaming OODT](A-Guide-to-Streaming-OODT)
-- [Apache OODT](Home)
-- [Apache OODT APIs](Apache-OODT-APIs)
-- [Apache OODT CM demystified](Apache-OODT-CM-demystified)
+- [Mnemosyne](Home)
+- [Mnemosyne APIs](Apache-OODT-APIs)
+- [Mnemosyne CM demystified](Apache-OODT-CM-demystified)
 - [BASH and TCSH shell tools for File Manager](BASH-and-TCSH-shell-tools-for-File-Manager)
 - [Building and deploying CAS Curator](Building-and-deploying-CAS-Curator)
 - [Building OODT](Building-OODT)
@@ -40,7 +46,7 @@ Imported from the archived Apache Confluence OODT space.
 - [Ganglia plugin for CAS Resource Manager](Ganglia-plugin-for-CAS-Resource-Manager)
 - [Getting products from a remote FileManager](Getting-products-from-a-remote-FileManager)
 - [Getting Started](Getting-Started)
-- [Getting started with Apache OODT](Getting-started-with-Apache-OODT)
+- [Getting started with Mnemosyne](Getting-started-with-Apache-OODT)
 - [Grid](Grid)
 - [Grid Developer Guides](Grid-Developer-Guides)
 - [Grid User Guides](Grid-User-Guides)
@@ -90,7 +96,7 @@ Imported from the archived Apache Confluence OODT space.
 - [Replace OODT's XMLPRC with Avro's RPC](Replace-OODT's-XMLPRC-with-Avro's-RPC)
 - [Report list subscription numbers in board reports, not # of messages.](Report-list-subscription-numbers-in-board-reports,-not-of-messages.)
 - [Rework OODT configuration to make use of Zookeeper for distributed configuration management](Rework-OODT-configuration-to-make-use-of-Zookeeper-for-distributed-configuration-management)
-- [Running multiple Apache OODT OPSUI](Running-multiple-Apache-OODT-OPSUI)
+- [Running multiple Mnemosyne OPSUI](Running-multiple-Apache-OODT-OPSUI)
 - [Screencasts](Screencasts)
 - [Simplify OODT configuration](Simplify-OODT-configuration)
 - [Skinning the OPSUI web application](Skinning-the-OPSUI-web-application)
@@ -113,7 +119,7 @@ Imported from the archived Apache Confluence OODT space.
 - [Using TikaCmdLineMetExtractor](Using-TikaCmdLineMetExtractor)
 - [Vagrant Powered OODT](Vagrant-Powered-OODT)
 - [Videos (screencasts)](Videos-(screencasts))
-- [What is Apache OODT Anyways?](What-is-Apache-OODT-Anyways)
+- [What is Mnemosyne Anyways?](What-is-Apache-OODT-Anyways)
 - [Where and what are the extension points?](Where-and-what-are-the-extension-points)
 - [Wings-OODT Standalone](Wings-OODT-Standalone)
 - [Wiring in an external met extractor written in Python](Wiring-in-an-external-met-extractor-written-in-Python)

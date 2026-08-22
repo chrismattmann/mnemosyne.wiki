@@ -2,6 +2,8 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+for+Real-World+Scenarios](https://cwiki.apache.org/confluence/display/OODT/OODT+for+Real-World+Scenarios)
 > Confluence page id: `120738153`; version: `1`; updated: `2019-07-16T06:10:40.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 If you are new to OODT, you may easily be overwhelmed by the sheer number of components and configurations in OODT. To make it easy to understand, a real-world use case of OODT is mentioned step-by-step in the content below, to get an understanding of how each component in OODT works together as one ecosystem.
 
 # Scenario

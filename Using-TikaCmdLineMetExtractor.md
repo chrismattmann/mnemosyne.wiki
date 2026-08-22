@@ -2,9 +2,11 @@
 
 > Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Using+TikaCmdLineMetExtractor](https://cwiki.apache.org/confluence/display/OODT/Using+TikaCmdLineMetExtractor)
 > Confluence page id: `57902023`; version: `2`; updated: `2015-05-15T00:12:00.000Z`.
+> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+
 # Introduction
 
-To use the [TikaCmdLineMetExtractor](https://github.com/apache/oodt/blob/b90b097dd007116077ac3973fd1b4b81ffee0673/metadata/src/main/java/org/apache/oodt/cas/metadata/extractors/TikaCmdLineMetExtractor.java) is easy. Just follow the below steps.
+To use the [TikaCmdLineMetExtractor](https://github.com/chrismattmann/mnemosyne/blob/b90b097dd007116077ac3973fd1b4b81ffee0673/metadata/src/main/java/org/apache/oodt/cas/metadata/extractors/TikaCmdLineMetExtractor.java) is easy. Just follow the below steps.
 
 What is it though? It is an extractor that leverages [Apache Tika](http://tika.apache.org/) to extract mime-type specifc metadata automatically for you. In other words, it will use Tika to extract metadata from over 1000+ supported file types, automatically!
 
