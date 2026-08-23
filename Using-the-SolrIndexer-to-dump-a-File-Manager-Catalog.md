@@ -1,9 +1,5 @@
 # Using the SolrIndexer to dump a File Manager Catalog
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Using+the+SolrIndexer+to+dump+a+File+Manager+Catalog](https://cwiki.apache.org/confluence/display/OODT/Using+the+SolrIndexer+to+dump+a+File+Manager+Catalog)
-> Confluence page id: `30736989`; version: `4`; updated: `2012-09-26T00:38:17.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 The SolrIndexer is a tool developed by Paul Ramirez to export a File Manager Catalog into [Apache Solr](http://lucene.apache.org/solr/).
 
 To use the tool, from the File Manager ./bin deployment directory, run:

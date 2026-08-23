@@ -1,9 +1,5 @@
 # Mnemosyne CM demystified
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Apache+OODT+CM+demystified](https://cwiki.apache.org/confluence/display/OODT/Apache+OODT+CM+demystified)
-> Confluence page id: `27829302`; version: `4`; updated: `2015-10-11T19:43:54.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ### The OODT Configuration Management (CM) area or my project's CM?
 
 Have you ever wondered where you should put the code you're developing? We all have! Here's a small little process that I ([Chris Mattmann](https://cwiki.apache.org/confluence/display/~chrismattmann)) use to distinguish when it's best to try and get something into OODT Git, versus just committing it locally to my project.

@@ -1,9 +1,5 @@
 # OODT Crawler Help
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Crawler+Help](https://cwiki.apache.org/confluence/display/OODT/OODT+Crawler+Help)
-> Confluence page id: `26804785`; version: `8`; updated: `2013-09-04T18:00:38.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 If like me, it's the first time you're trying to get a working crawler, here are a few simple guidelines that will hopefully be of use to you (this page is by no means a complete tutorial or official user guide).
 
 Please note, this page was updated in response to [this email](http://mail-archives.apache.org/mod_mbox/oodt-dev/201106.mbox/%3CE7399835-05B3-4B5B-AC91-19B2289D60E4@jpl.nasa.gov%3E).

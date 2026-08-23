@@ -1,9 +1,5 @@
 # Using OODT 0.1-incubating dependency fixer tool
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Using+OODT+0.1-incubating+dependency+fixer+tool](https://cwiki.apache.org/confluence/display/OODT/Using+OODT+0.1-incubating+dependency+fixer+tool)
-> Confluence page id: `25201366`; version: `3`; updated: `2011-02-10T13:50:07.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # Rationale
 
 The OODT 0.1-incubating dependency fixer tool allows for OODT 0.1-incubating components to be built and installed within a user's local maven repository. The tool seeks to address the build issue described in the following JIRA issue: <https://github.com/chrismattmann/mnemosyne/issues>

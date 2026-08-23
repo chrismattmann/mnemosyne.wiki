@@ -1,9 +1,5 @@
 # CAS-PGE Learn by Example
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/CAS-PGE+Learn+by+Example](https://cwiki.apache.org/confluence/display/OODT/CAS-PGE+Learn+by+Example)
-> Confluence page id: `27832664`; version: `27`; updated: `2014-11-10T05:04:37.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 The content of this page is reproduced from the tutorial written by Rishi Verma for [OODT-217](https://github.com/chrismattmann/mnemosyne/issues). This wiki is meant as a temporary holding place until the documentation makes its way into the official OODT source.
 
 The following guide serves as a hands-on learning exercise for explaining the basics of how a CAS-PGE project can be set up and used. For this exercise, it will be necessary to download a sample project. Please obtain this sample project from the following link: [fileconcatenator-pge.tar](https://cwiki.apache.org/confluence/download/attachments/27832664/fileconcatenator-pge.tar?version=1&modificationDate=1379090007000&api=v2).

@@ -1,9 +1,5 @@
 # Docker powered OODT
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Docker+powered+OODT](https://cwiki.apache.org/confluence/display/OODT/Docker+powered+OODT)
-> Confluence page id: `50857496`; version: `4`; updated: `2019-03-27T04:18:43.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # Running
 
 Docker containers are an emerging technology that allows users to run ultra lightweight virtual machines on their computer.

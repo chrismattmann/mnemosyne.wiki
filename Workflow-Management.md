@@ -1,9 +1,5 @@
 # Workflow Management
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Workflow+Management](https://cwiki.apache.org/confluence/display/OODT/Workflow+Management)
-> Confluence page id: `27828875`; version: `2`; updated: `2011-10-14T23:10:43.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ### Overview
 
 We'd like to support what is normally called [Workflow](http://www.gridbus.org/reports/GridWorkflowTaxonomy.pdf) by taking the existing processing pipeline capabilities out of the existing CAS, and separating these capabilities, untying them from their relationship with file management and product ingestion. In order to support generic Workflow, there needs to be the separate notion of "Workflow Management". This page will discuss what capabilities a Workflow Manager should have.

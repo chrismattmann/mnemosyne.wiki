@@ -1,9 +1,5 @@
 # OODT Eclipse Developer Help
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Eclipse+Developer+Help](https://cwiki.apache.org/confluence/display/OODT/OODT+Eclipse+Developer+Help)
-> Confluence page id: `24184793`; version: `4`; updated: `2011-01-10T22:45:54.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # Working with OODT and Eclipse
 
 Are you using OODT with Eclipse? Are you stuck trying to get the classpath set up, and your project working? Read on!

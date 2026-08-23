@@ -1,9 +1,5 @@
 # OODT PushPull performance over modified network
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+PushPull+performance+over+modified+network](https://cwiki.apache.org/confluence/display/OODT/OODT+PushPull+performance+over+modified+network)
-> Confluence page id: `48203186`; version: `13`; updated: `2014-11-13T12:10:36.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # **Single file transfer**
 
 These tests were performed using a 1024 MB file for transfer of the hdf5 format. Without any network modifications or errors induced, the average file transfer time using Pushpull was ~332.416s which will be used as the reference figure **(R1)** in the discussion to continue. While the performance of the tool is evaluated, the capability of tool to deal with network modifications is studied here. The network was modified using the **iproute2** package.

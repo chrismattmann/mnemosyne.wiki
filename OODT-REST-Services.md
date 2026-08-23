@@ -1,9 +1,5 @@
 # OODT REST Services
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+REST+Services](https://cwiki.apache.org/confluence/display/OODT/OODT+REST+Services)
-> Confluence page id: `25202243`; version: `13`; updated: `2015-10-05T17:54:57.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 This page serves as an area to collocate the documentation on any REST endpoints that the OODT infrastructure exposes.
 
 Need a endpoint summary table here that anchors to the other sections.

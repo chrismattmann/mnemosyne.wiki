@@ -1,9 +1,5 @@
 # Ganglia plugin for CAS Resource Manager
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Ganglia+plugin+for+CAS+Resource+Manager](https://cwiki.apache.org/confluence/display/OODT/Ganglia+plugin+for+CAS+Resource+Manager)
-> Confluence page id: `34014289`; version: `3`; updated: `2013-08-11T16:34:39.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 Mnemosyne CAS Resource Management component (or Resource Manager for short) sends Jobs to resource nodes to be executed and Resource manager should be able to monitor each of these resource nodes of a cluster on demand. The idea is to leverage on Ganglia \[1\] in monitoring those resource nodes.
 Ganglia is a BSD-licensed scalable distributed monitoring system for high-performance computing systems such as clusters and Grids. It is based on a hierarchical design targeted at federations of clusters. It leverages widely used technologies such as XML for data representation, XDR for compact, portable data transport, and RRDtool for data storage and visualization.
 

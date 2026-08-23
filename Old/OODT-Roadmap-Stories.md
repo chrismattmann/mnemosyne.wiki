@@ -1,9 +1,5 @@
 # OODT Roadmap Stories
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Roadmap+Stories](https://cwiki.apache.org/confluence/display/OODT/OODT+Roadmap+Stories)
-> Confluence page id: `44303952`; version: `12`; updated: `2018-09-29T09:42:06.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 These pages relate to the Mnemosyne teleconference held on 07 August 2014 relating to the OODT project and roadmap going forward.
 
 The issues that were discussed and are to be addressed are as follows

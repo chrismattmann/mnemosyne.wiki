@@ -1,9 +1,5 @@
 # Understanding the flow of Metadata during PGE based Processing
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Understanding+the+flow+of+Metadata+during+PGE+based+Processing](https://cwiki.apache.org/confluence/display/OODT/Understanding+the+flow+of+Metadata+during+PGE+based+Processing)
-> Confluence page id: `44303488`; version: `2`; updated: `2014-08-03T18:43:00.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ![](https://cwiki.apache.org/confluence/download/attachments/44303488/image2014-8-3%2011%3A32%3A40.png?version=1&modificationDate=1407090760000&api=v2)
 
 # The Big Picture

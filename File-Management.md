@@ -1,9 +1,5 @@
 # File Management
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/File+Management](https://cwiki.apache.org/confluence/display/OODT/File+Management)
-> Confluence page id: `27828877`; version: `2`; updated: `2011-10-14T23:13:00.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ### Overview
 
 The file management component of a Catalog and Archive Service (CAS) should provide everything that you need to catalog, archive and manage files, and directories, and their associated metadata. This capability is largely provided by the existing CAS, however there are several capabilities that need to be extended, enhanced, or completely rethough and engineered to support current and upcoming missions and projects. These capabilities more or less fall into several areas, including:

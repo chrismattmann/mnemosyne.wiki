@@ -1,9 +1,5 @@
 # Quick Start for PCS OPSUI
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Quick+Start+for+PCS+OPSUI](https://cwiki.apache.org/confluence/display/OODT/Quick+Start+for+PCS+OPSUI)
-> Confluence page id: `30749302`; version: `6`; updated: `2014-08-01T04:36:38.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 The PCS Operator Interface is a whiz bang interface for bringing together all of the CAS/PCS components (file manager, workflow manager, resource manager, crawler, etc.) under one roof, and for monitoring their status, file ingestion, job processing, etc., and then for browsing the files and metadata collected, and jobs/workflow processes being run. Provenance and pedigree are made available and tied together through the PCS trace tool which is integrated into the interface, and health and monitoring is provided by the PCS stat tool also integrated into the interface.
 
 This is a Quick Start for getting PCS OPSUI running.

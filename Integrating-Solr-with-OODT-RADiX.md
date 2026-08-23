@@ -1,9 +1,5 @@
 # Integrating Solr with OODT RADiX
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Integrating+Solr+with+OODT+RADiX](https://cwiki.apache.org/confluence/display/OODT/Integrating+Solr+with+OODT+RADiX)
-> Confluence page id: `42566036`; version: `3`; updated: `2014-10-27T17:26:52.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ## Description:
 
 The following guide helps you do the following:

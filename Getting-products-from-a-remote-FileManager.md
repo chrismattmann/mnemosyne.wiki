@@ -1,9 +1,5 @@
 # Getting products from a remote FileManager
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Getting+products+from+a+remote+FileManager](https://cwiki.apache.org/confluence/display/OODT/Getting+products+from+a+remote+FileManager)
-> Confluence page id: `27831843`; version: `11`; updated: `2015-05-21T14:41:52.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # Introduction
 
 Given the following scenario:

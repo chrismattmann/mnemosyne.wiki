@@ -1,9 +1,5 @@
 # OODT Distributed Configuration Management
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+Distributed+Configuration+Management](https://cwiki.apache.org/confluence/display/OODT/OODT+Distributed+Configuration+Management)
-> Confluence page id: `71014354`; version: `9`; updated: `2017-08-24T16:02:40.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 With the new ***distributed configuration management** *feature of OODT, users now get the chance deploy large number of instances of OODT components without having to worry about manually configuring all those instances. This new feature allows any OODT component to retrieve configuration required from [zookeeper](https://zookeeper.apache.org/) on the fly.
 
 # Example Scenario

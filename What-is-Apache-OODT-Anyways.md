@@ -1,20 +1,27 @@
-# What is Mnemosyne Anyways?
+# What is Mnemosyne?
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=27361963](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=27361963)
-> Confluence page id: `27361963`; version: `2`; updated: `2011-06-24T11:32:46.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+Mnemosyne ingests data, runs it through processing stages, and **remembers**
+every product — origin, metadata, lineage, and the configuration that produced
+it. That record is the point. Workflow and resource management are how it gets
+there.
 
-## Why does this page exist?
+It is not a generic scheduler, and it is not a pile of shell scripts. Pipelines
+are XML you can read without having written them.
 
-Every great open-source project has two fundamental elements, 1.) A Great Community 2.) Excellent Documentation.  Both elements are required to make the software usable and appealing to new comers.  Long time committers on the project tend to forget what it is like being new and not easily understanding OODT.  Time and time again people look at OODT and wonder, "What does OODT do...and does it provide value to ME?"  
+## What you actually run
 
-This page aims to accomplish 2 goals:
+- **File Manager** — catalog and archive; the system of record
+- **Crawler** — brings products in and can fire post-ingest workflows
+- **Workflow Manager** — stages and conditions
+- **Resource Manager** — where jobs run
+- **PGE** — your executables, wrapped as stages
+- **Solr** — optional index of the catalog
+- **OPSUI / Curator / CLI** — operate it
 
-1.  Give new users a voice/place to ask questions and provide comments (yes, this can be done on the mailing list, but check out the next point)
-2.  Provide the basis for a "New User Overview" page (thanks to Phillip Rhodes for the idea)
+See the diagram on [Home](Home) and the table on [Key Components](Key-Components).
 
-## Okay. Great!  Now what?
+## Name
 
-Add to this wiki (Below the Horizontal Rule Please) and post questions, thoughts, comments...anything that comes to mind when exploring our project/code/website everything is wide open and fair game.  Once we have enough content we will do our best to distill it down and create the aforementioned 'New User Overview' page on our site to help educate new users more effectively.
-
-------------------------------------------------------------------------
+Mnemosyne is the Titaness of memory. Apache OODT is the legacy name. Java
+packages remain `org.apache.oodt.*`; Maven coordinates are
+`ai.mattmann.mnemosyne`.

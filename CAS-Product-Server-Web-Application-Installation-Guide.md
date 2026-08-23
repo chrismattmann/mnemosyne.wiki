@@ -1,9 +1,5 @@
 # CAS Product Server Web Application - Installation Guide
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/CAS+Product+Server+Web+Application+-+Installation+Guide](https://cwiki.apache.org/confluence/display/OODT/CAS+Product+Server+Web+Application+-+Installation+Guide)
-> Confluence page id: `34023560`; version: `3`; updated: `2013-09-21T17:05:00.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ### Requirements
 
 The CAS Product Server web application should work on most platforms including Mac OSX, Linux (e.g. Ubuntu) and Windows. [Maven](http://maven.apache.org) is required to build the web application and a web server such as [Tomcat](http://tomcat.apache.org) is required to deploy and run the application. A running [OODT file manager](OODT-Filemgr-User-Guide) is required for the web application to work.

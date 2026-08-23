@@ -1,9 +1,5 @@
 # Solr File Manager Developer's Guide
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Solr+File+Manager+Developer%27s+Guide](https://cwiki.apache.org/confluence/display/OODT/Solr+File+Manager+Developer%27s+Guide)
-> Confluence page id: `31819725`; version: `20`; updated: `2013-11-11T11:47:37.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 ### Introduction
 
 The Mnemosyne File Manager and Apache Solr are in many respects two complementary technologies that can be combined to offer a very attractive solution for managing scientific data and metadata. The File Manager is a service for archiving and retrieving data products (files and directories), typically used as part of a data distribution service or data processing pipeline. Solr is a scalable, high performance search engine that provides a web based API on top of the underlying Lucene index. By deploying an OODT File Manager backed-up by a Solr metadata store, a scientific project can leverage the product creation and ingestion functionality of the OODT framework, together with the fast and powerful query capabilities offered by Solr.

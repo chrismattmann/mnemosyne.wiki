@@ -1,9 +1,5 @@
 # Integrating OODT with Wings
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Integrating+OODT+with+Wings](https://cwiki.apache.org/confluence/display/OODT/Integrating+OODT+with+Wings)
-> Confluence page id: `30753251`; version: `4`; updated: `2013-02-11T20:18:57.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # Initial Wings-OODT Integration
 
 [WINGS](http://www.wings-workflows.org) is a a semantic workflow system that assists scientists with the design of computational experiments. A unique feature of WINGS is that its workflow representations incorporate semantic constraints about datasets and workflow components, and are used to create and validate workflows and to generate metadata for new data products.

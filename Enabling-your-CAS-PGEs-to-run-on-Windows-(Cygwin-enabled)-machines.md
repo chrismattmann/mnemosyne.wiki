@@ -1,9 +1,5 @@
 # Enabling your CAS PGEs to run on Windows (Cygwin enabled) machines
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Enabling+your+CAS+PGEs+to+run+on+Windows+%28Cygwin+enabled%29+machines](https://cwiki.apache.org/confluence/display/OODT/Enabling+your+CAS+PGEs+to+run+on+Windows+%28Cygwin+enabled%29+machines)
-> Confluence page id: `30756185`; version: `7`; updated: `2015-04-24T19:02:01.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 This wiki page addresses the implementation side of [OODT-568](https://github.com/chrismattmann/mnemosyne/issues). Specifically, this document will show you how to run your pre-existing PGE Task within a Windows (Cygwin-enabled) environment.
 
 ### Requirements:

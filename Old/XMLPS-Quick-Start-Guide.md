@@ -1,9 +1,5 @@
 # XMLPS Quick Start Guide
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/XMLPS+Quick+Start+Guide](https://cwiki.apache.org/confluence/display/OODT/XMLPS+Quick+Start+Guide)
-> Confluence page id: `30746352`; version: `14`; updated: `2015-10-11T19:45:20.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 Mnemosyne [XMLPS](http://oodt.apache.org/components/maven/xmlps) is an extensible, configurable [product](http://oodt.apache.org/components/maven/product/) and [profile](http://oodt.apache.org/components/maven/profile) server that easily exposes DBMS-backed repositories and catalogs, respectively, over a REST-ful interface.
 
 XMLPS grew out of the [EDRN Informatics Center](http://cancer.jpl.nasa.gov/) and its EDRN Resource Network Exchange (ERNE) project.

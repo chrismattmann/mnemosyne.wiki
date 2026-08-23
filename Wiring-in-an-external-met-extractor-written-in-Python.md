@@ -1,9 +1,5 @@
 # Wiring in an external met extractor written in Python
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Wiring+in+an+external+met+extractor+written+in+Python](https://cwiki.apache.org/confluence/display/OODT/Wiring+in+an+external+met+extractor+written+in+Python)
-> Confluence page id: `26120418`; version: `2`; updated: `2011-05-20T10:51:05.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 1\. write your python met extractor and get it producing the right cas met that you want
 2. write up file manager policy by editing the elements.xml
 file and then mapping them to the HDF5 product type in product-types.xml

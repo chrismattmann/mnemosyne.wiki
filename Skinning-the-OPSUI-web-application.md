@@ -1,9 +1,5 @@
 # Skinning the OPSUI web application
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Skinning+the+OPSUI+web+application](https://cwiki.apache.org/confluence/display/OODT/Skinning+the+OPSUI+web+application)
-> Confluence page id: `31818726`; version: `7`; updated: `2017-04-16T17:13:36.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 This document describes the steps involved in skinning the OPSUI web application and/or using the pre-existing skins.
 
 ## Using existing skins

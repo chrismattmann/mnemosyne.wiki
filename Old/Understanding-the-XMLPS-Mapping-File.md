@@ -1,9 +1,5 @@
 # Understanding the XMLPS Mapping File
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Understanding+the+XMLPS+Mapping+File](https://cwiki.apache.org/confluence/display/OODT/Understanding+the+XMLPS+Mapping+File)
-> Confluence page id: `31825517`; version: `3`; updated: `2013-06-20T10:42:18.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 The mapping file (ps-example.xml by default) tells XMLPS how to interact with the underlying database.
 
 The **tables** element tells XMLPS which tables it should care about and how it should join those tables. At the minimum you must specify a default table

@@ -1,10 +1,8 @@
 # Mnemosyne Wiki
 
-[Mnemosyne](Home) is the continuation of **Apache OODT**, retired to the
-[Apache Attic](https://attic.apache.org/projects/oodt.html) in April 2023.
-*Apache OODT* is the legacy name.
+[Mnemosyne](Home) — ingest, process, remember.
 
-[Source &amp; issues on GitHub](https://github.com/chrismattmann/mnemosyne)
+[Source and issues](https://github.com/chrismattmann/mnemosyne)
 
 ## Start here
 

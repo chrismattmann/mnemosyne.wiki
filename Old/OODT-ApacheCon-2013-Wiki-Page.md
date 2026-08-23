@@ -1,9 +1,5 @@
 # OODT ApacheCon 2013 Wiki Page
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/OODT+ApacheCon+2013+Wiki+Page](https://cwiki.apache.org/confluence/display/OODT/OODT+ApacheCon+2013+Wiki+Page)
-> Confluence page id: `30754799`; version: `8`; updated: `2013-03-11T12:30:29.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 This page serves as a resource for collaborating, sharing, and learning about all things OODT at ApacheCon 2013, Portland OR.
 
 ### Available Presentations:

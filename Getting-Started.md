@@ -1,23 +1,37 @@
 # Getting Started
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Getting+Started](https://cwiki.apache.org/confluence/display/OODT/Getting+Started)
-> Confluence page id: `109445330`; version: `2`; updated: `2019-03-26T21:51:39.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
+Mnemosyne is middleware: you wire File Manager, Workflow, Resource Manager,
+Crawler, and PGE into a pipeline. Three ways in.
 
-Mnemosyne is middleware, not an out-of-the-box application. RADiX still compiles a full platform you can develop and deploy. Docker is in `deployment/` in the source tree.
+Runtime: **JDK 21**, **Maven 3**. Coordinates:
+`ai.mattmann.mnemosyne` / version `1.11.0`.
 
-## Option 1 - Using Docker
+## 1. Docker
 
-Link - [Docker powered OODT](Docker-powered-OODT)
+Compose lives in the source tree at `deployment/docker-compose.yml`.
 
-## Option 2 - Using RADiX
+See [Docker powered OODT](Docker-powered-OODT) for the container walkthrough.
 
-Link - [RADiX Powered By OODT](RADiX-Powered-By-OODT)
+## 2. RADiX
 
-See also [this video](https://youtu.be/ZYlFqXVUlyw) of RADiX in action (Apache OODT-era, still the same archetype).
+RADiX generates a full stack — File Manager, Workflow Manager, Resource Manager,
+Crawler, Solr, Tomcat — as a starting point for a new pipeline. Archetypes are
+in `mvn/archetypes/`.
 
-## Option 3 - Build Straight From Source
+[RADiX Powered By OODT](RADiX-Powered-By-OODT)
 
-Link - [Building OODT](Building-OODT)
+[DRAT](https://github.com/chrismattmann/drat) and
+[BigTranslate](https://github.com/chrismattmann/bigtranslate) are RADiX
+deployments you can read as examples.
+
+## 3. Build from source
+
+```bash
+git clone https://github.com/chrismattmann/mnemosyne.git
+cd mnemosyne
+mvn clean install
+```
+
+Details: [Building Mnemosyne](Building-OODT).
 
 Vagrant-based installs are preserved under [Old](Old/Vagrant-Powered-OODT).

@@ -1,9 +1,5 @@
 # Understanding CAS-PGE Metadata Precendence
 
-> Imported from the archived Apache OODT Confluence wiki: [https://cwiki.apache.org/confluence/display/OODT/Understanding+CAS-PGE+Metadata+Precendence](https://cwiki.apache.org/confluence/display/OODT/Understanding+CAS-PGE+Metadata+Precendence)
-> Confluence page id: `44303628`; version: `1`; updated: `2014-08-04T23:35:32.000Z`.
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html) in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as `OODT_HOME`, `oodt-core` and `org.apache.oodt.*` class names are unchanged in the software and are correct as written.
-
 # CAS-PGE Metadata: The Basics
 
 I'm writing this guide to better inform you all of what I've been learning and remembering about CAS-PGE metadata. CAS-PGE metadata or "pgeMetadata" is a combined metadata object, that brings together static task configuration, dynamic metadata context information and local, custom PGE metadata in a unified object. It was invented by Brian Foster and is really an advanced object. You can query pgeMetadata only for the dynamic or static information, combine metadata recursively using PathUtils replacement (the subject of likely another guide!), and replace and filter metadata depending on what its scope is. CAS-PGE enforces a particular scope of metadata that can be somewhat confusing, so I'll try to explain.
