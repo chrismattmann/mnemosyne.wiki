@@ -1,11 +1,5 @@
 # Packaged Workflow Repository
 
-> **Mnemosyne** is the continuation of Apache OODT, which the Apache Software
-> Foundation retired to the [Attic](https://attic.apache.org/projects/oodt.html)
-> in April 2023. *Apache OODT* is the legacy name. Technical identifiers such as
-> `org.apache.oodt.*` class names are unchanged in the software and are correct
-> as written.
-
 `PackagedWorkflowRepository` is the workflow repository behind the queue-based
 engine. It reads the Workflow2 — "WEngine" — XML dialect, in which workflows
 nest inside one another, and hands the engine a model it can actually run.

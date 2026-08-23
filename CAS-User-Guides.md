@@ -20,6 +20,7 @@
 - [Using the OODT CAS FileManager Import Export tool](Using-the-OODT-CAS-FileManager-Import-Export-tool)
 - [Using the SolrIndexer to dump a File Manager Catalog](Using-the-SolrIndexer-to-dump-a-File-Manager-Catalog)
 - [Wiring in an external met extractor written in Python](Wiring-in-an-external-met-extractor-written-in-Python)
+- [Packaged Workflow Repository](Packaged-Workflow-Repository)
 - [Workflow2 Quick Start Guide](Workflow2-Quick-Start-Guide)
 - [Workflow2 User Guide](Workflow2-User-Guide)
 - [Workflow and CAS-PGE world](Workflow-and-CAS-PGE-world)

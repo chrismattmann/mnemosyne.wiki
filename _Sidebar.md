@@ -27,7 +27,7 @@
 - [Dump a catalog to Solr](Using-the-SolrIndexer-to-dump-a-File-Manager-Catalog)
 - [Solr with RADiX](Integrating-Solr-with-OODT-RADiX)
 
-## Workflow and PGE
+## Workflow
 
 - [Packaged Workflow Repository](Packaged-Workflow-Repository)
 - [Workflow Management](Workflow-Management)
@@ -35,6 +35,9 @@
 - [Workflow2 Quick Start](Workflow2-Quick-Start-Guide)
 - [Workflow2 User Guide](Workflow2-User-Guide)
 - [Workflow and CAS-PGE](Workflow-and-CAS-PGE-world)
+
+## PGE
+
 - [CAS-PGE Help](CAS-PGE-Help-and-Documentation)
 - [CAS-PGE Learn by Example](CAS-PGE-Learn-by-Example)
 - [PGE metadata precedence](Understanding-CAS-PGE-Metadata-Precendence)

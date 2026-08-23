@@ -46,7 +46,7 @@ Worked deployments: [DRAT](https://github.com/chrismattmann/drat) and
 | Module | Role | Docs |
 |---|---|---|
 | **File Manager** | Catalogs products and their metadata | [Overview](CAS-File-Manager-Overview) · [User guide](OODT-Filemgr-User-Guide) · [Policy](Everything-you-want-to-know-about-File-Manager-Policy) |
-| **Workflow Manager** | Orchestrates processing stages | [Help](Workflow-Manager-Help) · [Workflow2](Workflow2-User-Guide) |
+| **Workflow Manager** | Orchestrates processing stages | [Packaged Workflow Repository](Packaged-Workflow-Repository) · [Help](Workflow-Manager-Help) · [Workflow2](Workflow2-User-Guide) |
 | **Resource Manager** | Dispatches jobs across nodes | [FAQ](FAQ-Resource-Manager) |
 | **Crawler** | Ingests products and fires post-ingest workflows | [Crawler help](OODT-Crawler-Help) |
 | **PGE** | Wraps executables as pipeline stages | [Learn by example](CAS-PGE-Learn-by-Example) |
