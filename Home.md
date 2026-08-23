@@ -38,7 +38,7 @@ Mnemosyne is middleware, not an out-of-the-box application. Start here:
 2. [Building Mnemosyne](Building-OODT) — JDK 21, Maven 3, `mvn clean install`
 3. [Key Components](Key-Components)
 
-Worked deployments: [DRAT](https://github.com/chrismattmann/drat) and
+Working deployments: [DRAT](https://github.com/chrismattmann/drat) and
 [BigTranslate](https://github.com/chrismattmann/bigtranslate).
 
 # Components
@@ -62,7 +62,8 @@ OODT ran real science at JPL and elsewhere before the ASF retirement:
 - NASA Earth science missions (OCO, Seawinds/QuickSCAT, NPP Sounder PEATE, SMAP)
 - [NASA's Planetary Data System (PDS)](http://pds.nasa.gov/)
 - [NCI Early Detection Research Network (EDRN)](http://cancer.gov/edrn)
-- [DRAT](https://github.com/chrismattmann/drat), built on top of it
+- [DRAT](https://github.com/chrismattmann/drat) and
+  [BigTranslate](https://github.com/chrismattmann/bigtranslate), built on top of it
 
 Apache OODT is the legacy name. If you searched for it, you are in the right place.
 

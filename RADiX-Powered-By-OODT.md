@@ -12,7 +12,7 @@ Archetypes live in the source tree:
 Runtime: **JDK 21**, **Maven 3**. Coordinates:
 `ai.mattmann.mnemosyne` / version `1.11.0`.
 
-Worked deployments: [DRAT](https://github.com/chrismattmann/drat) and
+Working deployments: [DRAT](https://github.com/chrismattmann/drat) and
 [BigTranslate](https://github.com/chrismattmann/bigtranslate).
 
 The `radix-archetype` module is **not** published to Maven Central
