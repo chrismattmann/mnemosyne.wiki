@@ -161,16 +161,11 @@ flowchart LR
   W ==>|computeEvents| R
 ```
 
-**1. Every workflow id in the file is an event.** There is no event declaration
-in this dialect. `getRegisteredEvents()` returns workflow ids, and you start a
-workflow by sending an event named after it.
-
-> The generated `parallel-<uuid>` wrappers from rewrite 3 are the exception, and
-> the two maps disagree about them: they appear in `getWorkflows()` but have no
-> event of their own. `computeEvents()` snapshots the workflow list before it
-> starts, and the wrappers are created while it runs, so no event is ever
-> registered for them. The effect is reasonable — a wrapper exists only to carry
-> one task inside its parent — but do not assume the two maps agree.
+**1. Every workflow is an event.** There is no event declaration in this
+dialect. `getRegisteredEvents()` returns workflow ids, and you start a workflow
+by sending an event named after it. The generated `parallel-<uuid>` wrappers
+from rewrite 3 are registered the same way, so everything `getWorkflows()`
+lists can be started.
 
 **2. A nested workflow becomes a redirect.** Inside a `sequential` parent, a
 child workflow is replaced by a generated `BranchRedirector` task whose
@@ -223,12 +218,12 @@ queue-based engine walks. Everything downstream of that point is described in
   express the dependency with conditions.
 - **Ids must be unique across every file in the directory**, since they share one
   map. A duplicate id silently replaces the earlier definition.
-- **`getWorkflows()` and `getRegisteredEvents()` do not agree** on generated
-  wrappers. See rewrite 1.
+- **Every file in the directory is parsed as one model.** Definitions and
+  references resolve across all of them, and the rewrites above are applied
+  once over the whole set rather than per file. That includes any editor
+  backup left behind, so keep the directory clean.
 - **`execution` attributes are ignored.** The element name decides.
 - **An unresolvable `extends` fails at startup**, not lazily.
-- **Every file in the directory is parsed**, including any editor backup left
-  behind. Keep the directory clean.
 
 ## Source
 
