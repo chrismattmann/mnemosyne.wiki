@@ -62,6 +62,11 @@ Current docs start at [Home](Home).
 - [Ganglia plugin for CAS Resource Manager](Old/Ganglia-plugin-for-CAS-Resource-Manager)
 - [Vagrant Powered OODT](Old/Vagrant-Powered-OODT)
 
+## Streaming (Kafka / Mesos / Spark era)
+
+- [Streaming OODT](Old/Streaming-OODT)
+- [A Guide to Streaming OODT](Old/A-Guide-to-Streaming-OODT)
+
 ## Media and bookmarks
 
 - [Screencasts](Old/Screencasts)

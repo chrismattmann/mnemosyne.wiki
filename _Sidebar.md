@@ -15,6 +15,7 @@
 
 ## File Manager
 
+- [File Management](File-Management)
 - [CAS File Manager Overview](CAS-File-Manager-Overview)
 - [Filemgr User Guide](OODT-Filemgr-User-Guide)
 - [File Manager Policy](Everything-you-want-to-know-about-File-Manager-Policy)
@@ -74,17 +75,7 @@
 - [XML-RPC → Avro RPC](OODT-XMLRPC-AvroRPC-Upgrade)
 - [Avro RPC design](Replace-OODT's-XMLPRC-with-Avro's-RPC)
 - [Extension points](Where-and-what-are-the-extension-points)
-- [Streaming](Streaming-OODT)
-- [Streaming guide](A-Guide-to-Streaming-OODT)
-
-## Indexes
-
-- [User Guides](User-Guides)
-- [CAS User Guides](CAS-User-Guides)
-- [Developer Guides](Developer-Guides)
-- [CAS Developer Guides](CAS-Developer-Guides)
-- [Tutorials](Tutorials-and-Walkthroughs)
 
 ## Old
 
-Apache OODT-era pages (ASF process, Push-Pull, XMLPS, Wings, Grid, XML-RPC, Vagrant, planning tickets) live under **[Old](Old)**. Original URLs still resolve via stubs.
+Apache OODT-era pages (ASF process, Push-Pull, XMLPS, Wings, Grid, XML-RPC, Vagrant, Streaming, planning tickets) live under **[Old](Old)**. Original URLs still resolve via stubs.

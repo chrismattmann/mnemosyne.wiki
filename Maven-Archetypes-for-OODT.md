@@ -1,5 +1,11 @@
 # Maven Archetypes for OODT
 
+Current path: [RADiX](RADiX-Powered-By-OODT) — `ai.mattmann.mnemosyne` /
+`radix-archetype` / `1.11.0`, JDK 21. Install Mnemosyne first; the archetype is
+not on Maven Central.
+
+What follows is the original planning page for those archetypes.
+
 # Overview
 
 Maven offers an improved way to export, configure and build OODT called Archetypes.  This wiki will be used to capture thoughts, ideas and plans for the first archetypes we develop for OODT.  To keep things simple we are going to initially focus on a small number of modules that are typically deployed and configured together.

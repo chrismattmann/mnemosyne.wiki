@@ -11,5 +11,3 @@
 | Solr catalog | Query File Manager | [Quick start](Solr-File-Manager-Quick-Start-Guide) |
 
 Diagram: [Home](Home).
-
-Indexes: [User Guides](User-Guides) · [CAS User Guides](CAS-User-Guides) · [Developer Guides](Developer-Guides)

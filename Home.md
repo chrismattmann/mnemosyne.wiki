@@ -66,8 +66,8 @@ OODT ran real science at JPL and elsewhere before the ASF retirement:
 
 Apache OODT is the legacy name. If you searched for it, you are in the right place.
 
-Older Confluence pages (ASF process, Push-Pull, XMLPS, Vagrant, XML-RPC) live under
-[Old](Old).
+Older Confluence pages (ASF process, Push-Pull, XMLPS, Vagrant, XML-RPC, Streaming)
+live under [Old](Old).
 
 # Contributing
 

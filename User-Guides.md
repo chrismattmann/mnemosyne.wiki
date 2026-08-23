@@ -1,3 +1,6 @@
 # User Guides
 
-This area is reserved for information regarding the use of the OODT framework and the modules within it.
+Use the sidebar, or start at [Home](Home) and [Key Components](Key-Components).
+Component guides are grouped there (File Manager, Workflow, PGE, Crawler, Runtime).
+
+Apache OODT-era material is under [Old](Old).

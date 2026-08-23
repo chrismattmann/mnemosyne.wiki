@@ -1,3 +1,7 @@
 # Developer Guides
 
-The developer guides folder is an area reserved for documentation relating to the development of the OODT framework.
+Start at [Getting started with Mnemosyne](Getting-started-with-Apache-OODT) and
+[Building Mnemosyne](Building-OODT). APIs and extension points are under Runtime
+in the sidebar.
+
+Apache OODT-era process and tooling are under [Old](Old).
