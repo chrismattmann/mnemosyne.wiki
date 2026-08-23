@@ -24,6 +24,10 @@ We'd like to support what is normally called [Workflow](http://www.gridbus.org/r
 
 - Workflow need not have any interaction with a database. What if one wants to persist a workflow in XML? Or as a flat file, or some other lightweight format?
 
+#### See also
+
+- [Packaged Workflow Repository](Packaged-Workflow-Repository) — the repository behind the queue-based engine, the nesting XML dialect it reads, and the four ways it rewrites a model before the engine sees it
+
 #### Resources
 
 - [Presentation on Workflow Management given by Chris at the OODT Component Working Group](https://cwiki.apache.org/confluence/download/attachments/27828875/Workflow%20Management.ppt?version=1&modificationDate=1318633906000&api=v2)

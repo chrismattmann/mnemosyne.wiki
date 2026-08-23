@@ -31,6 +31,7 @@
 
 ## Workflow and PGE
 
+- [Packaged Workflow Repository](Packaged-Workflow-Repository)
 - [Workflow Management](Workflow-Management)
 - [Workflow Manager Help](Workflow-Manager-Help)
 - [Workflow2 Quick Start](Workflow2-Quick-Start-Guide)
