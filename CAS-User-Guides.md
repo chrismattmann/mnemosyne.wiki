@@ -41,6 +41,4 @@ XML-RPC pages are under [Old](Old).
 
 ## OPSUI
 
-- [Quick Start for PCS OPSUI](Quick-Start-for-PCS-OPSUI)
-- [Running multiple Mnemosyne OPSUI](Running-multiple-Apache-OODT-OPSUI)
-- [Skinning the OPSUI web application](Skinning-the-OPSUI-web-application)
+- [OPSUI](OPSUI)

@@ -44,6 +44,18 @@ Current docs start at [Home](Home).
 - [Tutorials are static and don't allow for community updates](Old/Tutorials-are-static-and-don't-allow-for-community-updates)
 - [XML specification and/or schema](Old/XML-specification-and-or-schema)
 
+## JSP OPSUI, CAS Curator, and Docker
+
+- [Quick Start for PCS OPSUI](Old/Quick-Start-for-PCS-OPSUI)
+- [Running multiple Mnemosyne OPSUI](Old/Running-multiple-Apache-OODT-OPSUI)
+- [Skinning the OPSUI web application](Old/Skinning-the-OPSUI-web-application)
+- [Using CAS Curator](Old/Using-CAS-Curator)
+- [Building and deploying CAS Curator](Old/Building-and-deploying-CAS-Curator)
+- [CAS Curator REST API](Old/CAS-Curator-REST-API)
+- [Docker](Old/Docker-powered-OODT)
+
+Current operator UI: [OPSUI](OPSUI).
+
 ## Removed components and old protocols
 
 - [Exploring the OODT File Manager XML-RPC Interface](Old/Exploring-the-OODT-File-Manager-XML-RPC-Interface)

@@ -5,11 +5,11 @@ core getting-started material, not Apache process or retired tooling.
 
 - [What is Mnemosyne?](What-is-Apache-OODT-Anyways)
 - [Getting started with Mnemosyne](Getting-started-with-Apache-OODT)
-- [Getting Started](Getting-Started) — Docker, RADiX, or build from source
+- [Getting Started](Getting-Started) — RADiX or build from source
 - [Building Mnemosyne](Building-OODT)
 - [Key Components](Key-Components)
 - [RADiX](RADiX-Powered-By-OODT)
-- [Docker](Docker-powered-OODT)
+- [OPSUI](OPSUI)
 - [Mnemosyne APIs](Apache-OODT-APIs)
 - [Avro RPC upgrade](OODT-XMLRPC-AvroRPC-Upgrade)
 

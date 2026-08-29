@@ -25,7 +25,7 @@ Source and issues: <https://github.com/chrismattmann/mnemosyne>
 The **Crawler** brings products in. The **File Manager** is the system of record
 — catalog, metadata, and lineage. **Workflow Manager**, **Resource Manager**, and
 **PGE** process those products. **Solr** makes the catalog queryable.
-**OPSUI**, **Curator**, and the **CLI** are how you operate the stack.
+**OPSUI** and the **CLI** are how you operate the stack.
 
 Pipelines are described in structured XML rather than shell glue, so they can be
 read and changed by people who did not write them.
@@ -34,7 +34,7 @@ read and changed by people who did not write them.
 
 Mnemosyne is middleware, not an out-of-the-box application. Start here:
 
-1. [Getting Started](Getting-Started) — Docker, RADiX, or build from source
+1. [Getting Started](Getting-Started) — RADiX or build from source
 2. [Building Mnemosyne](Building-OODT) — JDK 21, Maven 3, `mvn clean install`
 3. [Key Components](Key-Components)
 
@@ -50,7 +50,7 @@ Working deployments: [DRAT](https://github.com/chrismattmann/drat) and
 | **Resource Manager** | Dispatches jobs across nodes | [FAQ](FAQ-Resource-Manager) |
 | **Crawler** | Ingests products and fires post-ingest workflows | [Crawler help](OODT-Crawler-Help) |
 | **PGE** | Wraps executables as pipeline stages | [Learn by example](CAS-PGE-Learn-by-Example) |
-| **OPSUI / Curator / CLI** | Operate and browse the stack | [OPSUI](Quick-Start-for-PCS-OPSUI) · [Curator](Using-CAS-Curator) · [CLI](OODT-CLI) |
+| **OPSUI / CLI** | Operate and browse the stack | [OPSUI](OPSUI) · [CLI](OODT-CLI) |
 | **Solr catalog** | Query the File Manager | [Quick start](Solr-File-Manager-Quick-Start-Guide) |
 
 Coming from XML-RPC-era OODT? See the [Avro RPC upgrade](OODT-XMLRPC-AvroRPC-Upgrade).
@@ -67,8 +67,8 @@ OODT ran real science at JPL and elsewhere before the ASF retirement:
 
 Apache OODT is the legacy name. If you searched for it, you are in the right place.
 
-Older Confluence pages (ASF process, Push-Pull, XMLPS, Vagrant, XML-RPC, Streaming)
-live under [Old](Old).
+Older Confluence pages (JSP OPSUI, CAS Curator, Docker, ASF process, Push-Pull,
+XMLPS, Vagrant, XML-RPC, Streaming) live under [Old](Old).
 
 # Contributing
 

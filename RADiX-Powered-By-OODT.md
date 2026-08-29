@@ -141,15 +141,15 @@ Generated source (before `mvn install`) keeps per-component `policy/`, `bin/`,
 and `etc/` next to `distribution/`, `webapps/`, and `extensions/`. Put that
 tree in git; the unpacked `$OODT_HOME` is a build output.
 
-The generated project also includes `docker-compose.yml` and `kubernetes/`.
-RADiX compose ports differ from [`deployment/docker-compose.yml`](Docker-powered-OODT)
-(Resource Manager `9001`, Workflow Manager `9002`). See [Docker](Docker-powered-OODT).
+The generated project may still include a leftover `docker-compose.yml` and
+`kubernetes/`. Docker-based installs are under [Old](Old/Docker-powered-OODT).
+Use `./bin/oodt start` and [OPSUI](OPSUI) at `http://localhost:8080/opsui`.
 
 ## See also
 
 - [Getting Started](Getting-Started)
 - [Building Mnemosyne](Building-OODT)
-- [Docker](Docker-powered-OODT)
+- [OPSUI](OPSUI)
 - [Solr with RADiX](Integrating-Solr-with-OODT-RADiX)
 - [Maven Archetypes](Maven-Archetypes-for-OODT)
 

@@ -10,7 +10,7 @@ The below links directly to the code. Here are some links to OODT wiki pages on 
 
 - [OODT REST Services](OODT-REST-Services)
 - [File Manager REST API](File-Manager-REST-API)
-- [CAS Curator REST API](CAS-Curator-REST-API)
+- [CAS Curator REST API](Old/CAS-Curator-REST-API) (removed)
 - [CAS Product Server Web APIs (version 2) - User Guide](CAS-Product-Server-Web-APIs-(version-2)-User-Guide)
 - [DRAT Proteus APIs (built on top of OODT)](https://github.com/apache/drat/wiki/DRAT-Proteus-REST-API)
 

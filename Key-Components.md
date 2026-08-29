@@ -7,7 +7,7 @@
 | Resource Manager | Dispatches jobs | [FAQ](FAQ-Resource-Manager) |
 | Crawler | Ingests products | [Crawler help](OODT-Crawler-Help) |
 | PGE | Wraps executables as stages | [Learn by example](CAS-PGE-Learn-by-Example) |
-| CLI / Curator / OPSUI | Operate the stack | [CLI](OODT-CLI) · [Curator](Using-CAS-Curator) · [OPSUI](Quick-Start-for-PCS-OPSUI) |
+| CLI / OPSUI | Operate the stack | [CLI](OODT-CLI) · [OPSUI](OPSUI) |
 | Solr catalog | Query File Manager | [Quick start](Solr-File-Manager-Quick-Start-Guide) |
 
 Diagram: [Home](Home).

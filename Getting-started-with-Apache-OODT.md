@@ -33,11 +33,9 @@ and Confluence are retired with the Apache project. Do not file there.
 | Resource Manager | `resource/` |
 | Crawler | `crawler/` |
 | PGE | `pge/` |
-| Curator | `curator/` |
 | OPSUI / PCS | `pcs/` |
 | CLI | `cli/` |
 | RADiX archetypes | `mvn/archetypes/` |
-| Docker | `deployment/` |
 
 [Extension points](Where-and-what-are-the-extension-points) describes how
 catalogs, repository managers, and similar pieces plug in.

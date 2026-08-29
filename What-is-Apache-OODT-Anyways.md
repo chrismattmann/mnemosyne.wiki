@@ -16,7 +16,7 @@ are XML you can read without having written them.
 - **Resource Manager** — where jobs run
 - **PGE** — your executables, wrapped as stages
 - **Solr** — optional index of the catalog
-- **OPSUI / Curator / CLI** — operate it
+- **OPSUI / CLI** — operate it
 
 See the diagram on [Home](Home) and the table on [Key Components](Key-Components).
 
